@@ -453,3 +453,6 @@ Files: `05_Air_Quality_Permit_95OPBO082/P050_Rail_Unloader_Analysis/Boulder_Coun
 - **1990s (documented):** Western Mobile Lyons Comprehensive Plan (exhibit in AP-22-0003), p. 3-12: Burlington Northern provides rail service "to Southdown and Ideal's cement terminal located west of Highway 36."
 - **2024-03-12 (documented):** Z-23-0002, Resolution 2024-030, Lyons-area rezoning to Agricultural.
 - **2026-10-12 (documented/reported):** Added a crosswalk of imagery observations against County permit records: `15_Boulder_County_Permit_Records/PHOTO_PERMIT_CROSSWALK.md`.
+
+### CDPHE Compliance Advisory, Case No. 2026-296 (added 2026-12-11)
+- **2026-11-18 (documented):** the CDPHE Air Pollution Control Division mails Compliance Advisory Case No. 2026-296 (AIRS 013-0003, permit 95OPBO082) to CEMEX, based on its August 20, 2025 inspection. It alleges dust-collector events at AIRS Points 002 and 007 (July 1 and September 3, 2024), finish-mill PM10 of 49 ppd against a 48 ppd limit (January 2025), at least 55 observations or complaints not adequately logged or documented as investigated (July 2024-June 2025), missed daily walk-throughs and incomplete observation records, THC monitor downtime of 6.74% in 2025 Q2, and deviations not accurately reported in semi-annual reports. See `05_Air_Quality_Permit_95OPBO082/Compliance_Advisory_2026-296/`.

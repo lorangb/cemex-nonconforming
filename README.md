@@ -22,7 +22,7 @@ of an appeal to the Boulder County **Board of Adjustment**.
 | `02_Nonconforming_Use_Evidence` | The core: new structures on the site, County determinations, the Board of Adjustment record, the *Sierra v. Billingsley* precedent, and the Martin Marietta precedent. |
 | `03_State_Mining_Permit_M1977208` | DRMS permit for the Lyons plant/quarry: technical revisions, inspections, reclamation. |
 | `04_Dowe_Flats_M1993041` | The Dowe Flats mining/reclamation permit. |
-| `05_Air_Quality_Permit_95OPBO082` | Title V air permit: permits, technical reviews, inspections, stack tests, emissions data, and a P050 rail-unloader throughput analysis. |
+| `05_Air_Quality_Permit_95OPBO082` | Title V air permit: permits, technical reviews, inspections, stack tests, emissions data, a P050 rail-unloader throughput analysis, and the CDPHE Compliance Advisory Case No. 2026-296 (Nov 18, 2026). |
 | `06_Boulder_County_Land_Use` | County proceedings: SU-22-0003, the ZON-23-0003 structural-enlargement matter, the Z-23-0002 rezoning, Land Use Code, Comprehensive Plan & IGAs. |
 | `07_EPA_Clean_Air_Act_Case` | The federal Clean Air Act lawsuit against CEMEX: pleadings, expert reports, exhibits, 2013 consent decree. |
 | `08_Operational_History_and_Traffic` | Operational-baseline and traffic record, incl. GNL's 2024 amicus brief and CEMEX's responses, MSHA federal mine-safety data, and Front Range cement-terminal notes and records (incl. the Mountain Cement NorCo terminal in Evans). |
@@ -49,3 +49,5 @@ items, and they cite the primary document for every figure; check the primary so
 **Update 2026-10-12:** Added Boulder County building permits BP-08-0871 (2008, dust collector on the rail unloading system) and BP-05-0129 (2005, replacement of the conditioning tower), both documented. See `05_Air_Quality_Permit_95OPBO082/P050_Rail_Unloader_Analysis/Boulder_County_Building_Permits/`.
 
 **Update 2026-10-12:** Added `15_Boulder_County_Permit_Records/`, a complete index of 137 Boulder County records for the Lyons plant area (1965–2026), with public files mirrored by decade (documented). Large modern plan sets are linked to the County's Accela portal, and private or personal records are excluded.
+
+**Update 2026-12-11:** Added the CDPHE Air Pollution Control Division Compliance Advisory, Case No. 2026-296 (mailed Nov 18, 2026; AIRS 013-0003), documented. Contact details redacted. See `05_Air_Quality_Permit_95OPBO082/Compliance_Advisory_2026-296/`.

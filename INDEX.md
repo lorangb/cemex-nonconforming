@@ -790,3 +790,4 @@
 | 2005-01-25 | BP-05-0129_2005_Replace_Conditioning_Tower.pdf | Boulder_County_Building_Permits | Building permit | BP-05-0129 |
 | 2026-10-12 | RECORD_INDEX.md (137 Boulder County records; files by decade) | 15_Boulder_County_Permit_Records | Index | Boulder County Accela |
 | 2026-10-12 | PHOTO_PERMIT_CROSSWALK.md | 15_Boulder_County_Permit_Records | Crosswalk | Boulder County / imagery |
+| 2026-11-18 | 2026-11-18_CDPHE_Compliance_Advisory_Case_2026-296_013-0003.pdf (CDPHE Compliance Advisory, Case No. 2026-296; contact details redacted) | Compliance_Advisory_2026-296 | Compliance advisory (documented) | 2026-296 (AIRS 013-0003) |
